@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>جزوه جامع فارماکولوژی ۲ - بیماری‌های التهابی مفاصل و داروهای تعدیل‌کننده سیر بیماری</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap');
+
+    :root {
+      --primary:    #1a237e;
+      --secondary:  #283593;
+      --accent1:    #0277bd;
+      --accent2:    #00838f;
+      --accent3:    #6a1b9a;
+      --accent4:    #ad1457;
+      --accent5:    #e65100;
+      --bg:         #f0f4ff;
+      --card:       #ffffff;
+      --text:       #1a1a2e;
+      --muted:      #546e7a;
+      --border:     #c5cae9;
+      --green:      #1b5e20;
+      --greenlight: #e8f5e9;
+      --redlight:   #ffebee;
+      --red:        #b71c1c;
+      --yellowlight:#fff8e1;
+      --yellow:     #f57f17;
+      --bluelight:  #e3f2fd;
+      --blue:       #0d47a1;
+      --purplelight:#f3e5f5;
+      --purple:     #4a148c;
+      --teallight:  #e0f7fa;
+      --teal:       #006064;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.9;
+      font-size: 15px;
+      padding-bottom: 120px; /* فضای فرار از تداخل نوار ابزار پایینی */
+    }
+
+    /* ===== استایل‌های همترازی و رفع تداخل تراز خطوط با استایل فلکس قالب بومی ===== */
+    strong.em, strong.em2, strong.em3, strong.em4 {
+      display: inline;
+      font-weight: 700;
+      line-height: inherit;
+      vertical-align: baseline;
+    }
+    strong.em { color: #b71c1c; }
+    strong.em2 { color: #1565c0; }
+    strong.em3 { color: #2e7d32; }
+    strong.em4 { color: #6a1b9a; }
+
+    /* ممانعت از به‌هم‌ریختگی تگ‌های لیست بر اثر ویژگی Flexbox پیش‌فرض قالب */
+    .li-content {
+      flex: 1;
+      display: inline;
+      line-height: 1.8;
+      color: var(--text);
+    }
+
+    /* بازنویسی کاملاً خطی و امن بخش کلید-مقدار جهت عدم تداخل با فلکس‌باکس */
+    .kv-row {
+      padding: 8px 0;
+      font-size: 14px;
+      border-bottom: 1px dotted #e0e4f8;
+      line-height: 1.8;
+    }
+    .kv-key {
+      font-weight: 700;
+      color: var(--secondary);
+      display: inline;
+      margin-left: 6px;
+    }
+    .kv-value {
+      color: var(--text);
+      display: inline;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin: 1px 2px;
+      vertical-align: middle;
+    }
+    .tag-blue   { background: #e3f2fd; color: #0d47a1; }
+    .tag-red    { background: #ffebee; color: #b71c1c; }
+    .tag-green  { background: #e8f5e9; color: #1b5e20; }
+    .tag-purple { background: #f3e5f5; color: #4a148c; }
+    .tag-orange { background: #fff3e0; color: #e65100; }
+    .tag-teal   { background: #e0f7fa; color: #006064; }
+    .tag-yellow { background: #fff8e1; color: #f57f17; }
+    .tag-pink   { background: #fce4ec; color: #880e4f; }
+
+    .hbadge {
+      display: inline-block;
+      align-items: center;
+      background: linear-gradient(135deg, #fff176, #ffee58);
+      color: #4a2c00;
+      border: 1px solid #f9a825;
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.3;
+      vertical-align: middle;
+    }
+
+    /* ===== COVER ===== */
+    .cover {
+      background: linear-gradient(135deg, #1a237e 0%, #283593 40%, #0277bd 100%);
+      color: white;
+      text-align: center;
+      padding: 60px 30px 50px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: -80px;
+      width: 300px; height: 300px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; right: -60px;
+      width: 250px; height: 250px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 6px 20px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+    .cover h1 {
+      font-size: 2.2em;
+      font-weight: 800;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .cover h2 {
+      font-size: 1.2em;
+      font-weight: 400;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+    .cover .meta {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .cover .meta-item {
+      background: rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 10px 20px;
+      font-size: 13px;
+    }
+    .cover .meta-item span { display: block; font-weight: 700; font-size: 15px; margin-top: 3px; }
+
+    /* ===== TOC ===== */
+    .toc {
+      background: white;
+      margin: 30px auto;
+      max-width: 960px;
+      border-radius: 16px;
+      padding: 30px 35px;
+      box-shadow: 0 4px 20px rgba(26,35,126,0.08);
+      border-right: 5px solid var(--primary);
+    }
+    .toc h3 {
+      font-size: 1.2em;
+      color: var(--primary);
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .toc ol {
+      padding-right: 20px;
+    }
+    .toc ol li {
+      padding: 5px 0;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .toc ol li a {
+      color: var(--accent1);
+      text-decoration: none;
+    }
+    .toc ol li a:hover { color: var(--primary); }
+
+    /* ===== MAIN WRAPPER ===== */
+    .main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ===== SECTION HEADER ===== */
+    .section-header {
+      border-radius: 14px;
+      padding: 18px 25px;
+      margin: 40px 0 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: white;
+      font-size: 1.25em;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    }
+    .section-header .icon {
+      font-size: 1.5em;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      width: 44px; height: 44px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .sh-blue   { background: linear-gradient(135deg, #1565c0, #0288d1); }
+    .sh-purple { background: linear-gradient(135deg, #6a1b9a, #ab47bc); }
+    .sh-teal   { background: linear-gradient(135deg, #00695c, #26a69a); }
+    .sh-red    { background: linear-gradient(135deg, #b71c1c, #ef5350); }
+    .sh-orange { background: linear-gradient(135deg, #e65100, #ff7043); }
+    .sh-green  { background: linear-gradient(135deg, #1b5e20, #43a047); }
+    .sh-indigo { background: linear-gradient(135deg, #283593, #5c6bc0); }
+    .sh-cyan   { background: linear-gradient(135deg, #006064, #00acc1); }
+
+    /* ===== SUBSECTION ===== */
+    .subsection {
+      background: white;
+      border-radius: 12px;
+      padding: 22px 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      border-top: 3px solid transparent;
+    }
+    .sub-blue   { border-top-color: #1565c0; }
+    .sub-purple { border-top-color: #6a1b9a; }
+    .sub-teal   { border-top-color: #00695c; }
+    .sub-red    { border-top-color: #b71c1c; }
+    .sub-orange { border-top-color: #e65100; }
+    .sub-green  { border-top-color: #1b5e20; }
+    .sub-indigo { border-top-color: #283593; }
+    .sub-pink   { border-top-color: #880e4f; }
+    .sub-brown  { border-top-color: #4e342e; }
+    .sub-cyan   { border-top-color: #006064; }
+
+    .subsection h4 {
+      font-size: 1.05em;
+      font-weight: 700;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px dashed var(--border);
+      color: var(--secondary);
+    }
+
+    /* ===== INFO BOX ===== */
+    .infobox {
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      display: flex;
+      gap: 12px;
+      font-size: 14px;
+    }
+    .infobox .ib-icon { font-size: 1.3em; flex-shrink: 0; margin-top: 1px; }
+    .ib-blue   { background: var(--bluelight);   border-right: 4px solid #1565c0; color: #0d1b5e; }
+    .ib-green  { background: var(--greenlight);  border-right: 4px solid #2e7d32; color: #1b3a1f; }
+    .ib-red    { background: var(--redlight);    border-right: 4px solid #c62828; color: #5c0000; }
+    .ib-yellow { background: var(--yellowlight); border-right: 4px solid #f9a825; color: #4a2c00; }
+    .ib-purple { background: var(--purplelight); border-right: 4px solid #6a1b9a; color: #2d0048; }
+    .ib-teal   { background: var(--teallight);   border-right: 4px solid #006064; color: #003033; }
+
+    /* ===== LIST STYLES ===== */
+    .list-styled {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0;
+    }
+    .list-styled li {
+      padding: 5px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 14px;
+      border-bottom: 1px dotted #e8eaf6;
+    }
+    .list-styled li:last-child { border-bottom: none; }
+    .list-styled li::before {
+      content: '◈';
+      color: var(--accent1);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .list-styled.green li::before  { color: #2e7d32; }
+    .list-styled.red li::before    { color: #c62828; }
+    .list-styled.purple li::before { color: #6a1b9a; }
+    .list-styled.teal li::before   { color: #006064; }
+    .list-styled.orange li::before { color: #e65100; }
+
+    /* ===== TABLE ===== */
+    .table-wrap { overflow-x: auto; margin: 16px 0; border-radius: 10px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    table thead tr {
+      background: var(--primary);
+      color: white;
+    }
+    table thead th {
+      padding: 12px 14px;
+      text-align: right;
+      font-weight: 700;
+    }
+    table tbody tr:nth-child(even) { background: #f5f7ff; }
+    table tbody tr:hover { background: #e8eaf6; }
+    table tbody td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #e0e4f8;
+      vertical-align: top;
+    }
+    table tbody tr:last-child td { border-bottom: none; }
+
+    /* ===== GRID 2-COL ===== */
+    .grid2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 14px 0;
+    }
+    @media(max-width:640px){ .grid2 { grid-template-columns: 1fr; } }
+
+    /* ===== MINI CARD ===== */
+    .mini-card {
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+    }
+    .mc-blue   { background: #e8eaf6; border-right: 3px solid #3949ab; }
+    .mc-green  { background: #e8f5e9; border-right: 3px solid #388e3c; }
+    .mc-red    { background: #ffebee; border-right: 3px solid #e53935; }
+    .mc-purple { background: #f3e5f5; border-right: 3px solid #8e24aa; }
+    .mc-orange { background: #fff3e0; border-right: 3px solid #f4511e; }
+    .mc-teal   { background: #e0f7fa; border-right: 3px solid #00838f; }
+    .mini-card h5 { font-weight: 700; margin-bottom: 8px; font-size: 14px; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--primary);
+      color: rgba(255,255,255,0.85);
+      text-align: center;
+      padding: 25px;
+      font-size: 13px;
+      margin-top: 60px;
+    }
+
+    /* ===== سیستم تعاملی یادداشت‌های درون‌متنی مینیاتوری ===== */
+    .note-marker {
+      background-color: #ffd54f !important;
+      border: 1px solid #ffb300 !important;
+      color: #000 !important;
+      border-radius: 4px !important;
+      cursor: pointer !important;
+      padding: 1px 4px !important;
+      margin: 0 3px !important;
+      font-size: 11px !important;
+      user-select: none !important;
+      display: inline-block !important;
+      vertical-align: middle !important;
+      font-weight: bold !important;
+      position: relative;
+      animation: notePulse 2s infinite;
+    }
+    @keyframes notePulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+
+    /* کدهای CSS خالص جهت سازگاری و نمایش یادداشت در نمایشگر فایل آفلاین iOS */
+    .note-tooltip {
+      display: none;
+      position: absolute;
+      bottom: 125%;
+      right: 0;
+      background: #37474f;
+      color: #ffffff;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      min-width: 180px;
+      max-width: 250px;
+      z-index: 1000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+      white-space: normal;
+      line-height: 1.5;
+      font-weight: normal;
+      text-align: right;
+    }
+    .note-marker:hover .note-tooltip, .note-marker:active .note-tooltip {
+      display: block !important;
+    }
+
+    /* ===== ساختار پنجره مودال مدیریت یادداشت‌ها ===== */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(26, 35, 126, 0.5);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 10000;
+      direction: rtl;
+    }
+    .modal-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+      border-top: 5px solid var(--primary);
+    }
+    .modal-card h4 {
+      margin-bottom: 14px;
+      color: var(--primary);
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .modal-textarea {
+      width: 100%;
+      height: 120px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      resize: none;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    .btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      font-size: 13px;
+    }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-danger { background: var(--red); color: white; }
+    .btn-secondary { background: #eceff1; color: #37474f; }
+
+    /* ===== نوار ابزار تعاملی انتهای صفحه ===== */
+    #highlight-panel {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: white;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+      border-radius: 50px;
+      padding: 10px 20px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 2px solid var(--primary);
+      direction: rtl;
+      width: max-content;
+      max-width: 95%;
+    }
+    #highlight-panel span {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .hl-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+    .hl-btn:hover { transform: scale(1.15); }
+    .hl-btn-yellow { background-color: #fff59d; }
+    .hl-btn-green  { background-color: #c8e6c9; }
+    .hl-btn-blue   { background-color: #bbdefb; }
+    .hl-btn-pink   { background-color: #f8bbd0; }
+    .panel-action-btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .panel-action-btn-red { background: var(--red); }
+  </style>
+</head>
+<body>
+
+<!-- نوار شناور ابزار چند پلتفرمی -->
+<div id="highlight-panel">
+  <span>🖍️ ابزار مطالعه:</span>
+  <button class="hl-btn hl-btn-yellow" onclick="applyColorHighlight('#fff59d')" title="زرد"></button>
+  <button class="hl-btn hl-btn-green" onclick="applyColorHighlight('#c8e6c9')" title="سبز"></button>
+  <button class="hl-btn hl-btn-blue" onclick="applyColorHighlight('#bbdefb')" title="آبی"></button>
+  <button class="hl-btn hl-btn-pink" onclick="applyColorHighlight('#f8bbd0')" title="صورتی"></button>
+  <button class="panel-action-btn" onclick="addNoteAtSelection()">📝 یادداشت</button>
+  <button class="panel-action-btn" onclick="viewAllNotes()">🔍 لیست یادداشت‌ها</button>
+  <button class="panel-action-btn panel-action-btn-red" onclick="clearSelectedHighlight()">❌ پاک‌کردن</button>
+  <button class="panel-action-btn" style="background:#2e7d32;" onclick="exportModifiedHTML()">📥 خروجی گرفتن از فایل</button>
+</div>
+
+<!-- پنجره مودال ثبت/ویرایش یادداشت -->
+<div class="modal-overlay" id="note-edit-modal">
+  <div class="modal-card">
+    <h4 id="modal-title">ثبت یادداشت جدید در این محل</h4>
+    <textarea class="modal-textarea" id="modal-note-input" placeholder="نکته مهم کلاسی خود را جهت مرور سریع بنویسید..."></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-primary" onclick="saveNoteChanges()">💾 ذخیره تغییرات</button>
+      <button class="btn btn-danger" id="btn-delete-note" onclick="deleteActiveNote()">❌ حذف یادداشت</button>
+      <button class="btn btn-secondary" onclick="closeNoteModal()">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<!-- پنجره مودال لیست همه‌ی یادداشت‌ها -->
+<div class="modal-overlay" id="all-notes-modal">
+  <div class="modal-card" style="max-height: 80%; overflow-y: auto; max-width: 600px;">
+    <h4>📋 تمام یادداشت‌های ثبت‌شده شما</h4>
+    <div id="all-notes-list" style="margin-bottom: 20px;">
+      <!-- لیست پویا به صورت خودکار پر خواهد شد -->
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" onclick="closeAllNotesModal()">بستن پنجره</button>
+    </div>
+  </div>
+</div>
+
+<div class="cover">
+  <div class="badge">درس فارماکولوژی ۲ - جلسه ۲</div>
+  <h1>داروهای ضدالتهاب و تعدیل‌کننده سیر بیماری (DMARDs)</h1>
+  <div class="meta">
+    <div class="meta-item">جلسه:<span>2</span></div>
+    <div class="meta-item">نویسنده و ویراستار:<span>احمدرضاعبداللهی پور</span></div>
+    <div class="meta-item">برای دریافت فایل های بیشتر به بات تلگرامی مراجعه کنید
+                        
+<a href="https://t.me/Medical_house_bot" target="_blank" style="
+    display: inline-block;
+    padding: 5px 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Tahoma, sans-serif;
+    font-weight: bold;">
+    🤖 شروع گفتگو با بات
+</a></div>
+
+  </div>
+</div>
+
+<div class="toc">
+  <h3>📋 فهرست مطالب جهت دسترسی سریع</h3>
+  <ol>
+    <li><a href="#sec1">بیماری التهابی مفاصل، آرتریت روماتوئید (RA) و علائم بالینی آن</a></li>
+    <li><a href="#sec2">معیارهای نوین تشخیص آرتریت روماتوئید (ACR/EULAR 2010)</a></li>
+    <li><a href="#sec3">داروهای ضدالتهاب غیراستروئیدی (NSAIDs) و جدول دوزها</a></li>
+    <li><a href="#sec4">سمیت گوارشی ناشی از NSAIDها و روش‌های محافظت معده</a></li>
+    <li><a href="#sec5">کورتیکواستروئیدها (کورتون‌ها) و مدیریت بالینی عوارض آنها</a></li>
+    <li><a href="#sec6">متوترکسات (Methotrexate - MTX)؛ استاندارد طلایی درمان</a></li>
+    <li><a href="#sec7">سایر DMARDهای سنتتیک (هیدروکسی‌کلروکین، سولفاسالازین و لفلونوماید)</a></li>
+    <li><a href="#sec8">داروهای بیولوژیک (bDMARDs) در روماتولوژی</a></li>
+  </ol>
+</div>
+
+<div class="main">
+
+  <!-- ===================== SECTION 1 ===================== -->
+  <div class="section-header sh-blue" id="sec1">
+    <div class="icon">🦴</div>
+    <span>۱. آرتریت روماتوئید (RA)، اتیولوژی و ویژگی‌های بالینی</span>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h4>تعریف و اتیولوژی پاتولوژیک آرتریت روماتوئید</h4>
+    <p>
+      آرتریت روماتوئید (<strong class="em2">Rheumatoid Arthritis</strong>) یک بیماری التهابی سیستمیک مزمن و با منشأ خودایمنی است که علت دقیق بروز آن هنوز ناشناخته باقی مانده است. این بیماری شایع‌ترین نوع آرتریت التهابی مزمن در جهان محسوب می‌شود.
+    </p>
+    <ul class="list-styled blue">
+      <li><span class="li-content"><strong>شیوع جهانی:</strong> این اختلال حدود <strong class="em">۰.۵ تا ۱ درصد</strong> از کل جمعیت جهان را درگیر می‌کند.</span></li>
+      <li><span class="li-content"><strong>توزیع جنسیتی:</strong> بیماری در <strong class="em">زنان ۲ تا ۳ برابر شایع‌تر از مردان</strong> است و آسیب‌های مخرب مفصلی شدیدی بر عملکرد بیمار وارد می‌سازد.</span></li>
+      <li><span class="li-content"><strong>زمینه ژنتیکی:</strong> ژنتیک مسئول <strong class="em">۵۰ تا ۶۰ درصد</strong> از بروز بیماری است و در بستگان درجه اولِ بیماران، شیوع آن چند برابر است.</span></li>
+      <li><span class="li-content"><strong>محرک‌های محیطی:</strong> عفونت‌های حاد و مزمن دستگاه‌های مختلف و مصرف مستمر دخانیات (<strong class="em">سیگار</strong>) از عوامل فعال‌کننده ژن‌های مرتبط با RA به شمار می‌روند.</span></li>
+    </ul>
+
+    <h4>الگوی بالینی درگیری و تغییرات مفصلی</h4>
+    <p>
+      درگیری مفاصل در این بیماری ویژگی‌های پاتوفیزیولوژیک زیر را داراست:
+    </p>
+    <ul class="list-styled green">
+      <li><span class="li-content"><strong>تقارن درگیری:</strong> درگیری مفاصل به صورت کاملاً <strong class="em3">دوطرفه و متقارن (Symmetrical)</strong> پدیدار می‌شود.</span></li>
+      <li><span class="li-content"><strong>مفاصل پیشگام:</strong> مفاصل کوچک دست، مچ دست و مفاصل پا اولین بخش‌هایی هستند که گرفتار التهاب سینوویال می‌گردند.</span></li>
+      <li><span class="li-content"><strong>خشکی صبحگاهی (Morning Stiffness):</strong> خشکی مفصلی بعد از بیدار شدن رخ می‌دهد و بیش از <strong class="em3">۳۰ تا ۴۵ دقیقه</strong> طول می‌کشد. استمرار خشکی صبحگاهی مفاصل برای <strong>بیش از یک ساعت</strong>، یک نشانه تشخیصی بسیار قوی به نفع این بیماری است.</span></li>
+      <li><span class="li-content"><strong>آسیب‌های بیولوژیک در مفصل روماتوئیدی:</strong> تخریب غضروف هموار مفصل، فرسایش شدید استخوان ساب‌کندرال و ایجاد استئوپروز ثانویه موضعی، لقی شدید غلاف تاندون‌ها و رباط‌های تکیه‌گاهی و تشکیل بافت التهابی مخرب به نام <strong class="em3">پانوس (Pannus)</strong> در مفصل.</span></li>
+    </ul>
+
+    <h4>جدول درصد شیوع درگیری مفاصل مختلف بر اساس اسلایدهای کلاسی</h4>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>نام مفصل درگیر</th>
+            <th>میزان شیوع درگیری در بیماران</th>
+            <th>عوارض پاتولوژیک و نشانه‌های بالینی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>مفاصل MCP و PIP دست</strong></td>
+            <td><strong>۹۰٪</strong></td>
+            <td>انحراف اولنار انگشتان، بروز دفورمیتی‌های حرکتی بارز دست</td>
+          </tr>
+          <tr>
+            <td><strong>مفاصل MTP پا</strong></td>
+            <td><strong>۹۰٪</strong></td>
+            <td>درد شدید هنگام ایستادن و انحراف انگشتان پا به طرف خارج</td>
+          </tr>
+          <tr>
+            <td><strong>مچ دست (Wrist)</strong></td>
+            <td><strong>۸۰٪</strong></td>
+            <td>از دست رفتن هم‌ترازی استخوان‌ها، محدودیت شدید خم و راست شدن</td>
+          </tr>
+          <tr>
+            <td><strong>زانو (Knee)</strong></td>
+            <td><strong>۸۰٪</strong></td>
+            <td>آب آوردن مفصل، محدودیت در راه رفتن و ضعف ثانویه عضلات ران</td>
+          </tr>
+          <tr>
+            <td><strong>مفصل مچ پا و ساب‌تالار (Ankle)</strong></td>
+            <td><strong>۸۰٪</strong></td>
+            <td>بی‌ثباتی شدید حرکتی و صاف شدن غیرطبیعی کف پا</td>
+          </tr>
+          <tr>
+            <td><strong>شانه (Shoulder)</strong></td>
+            <td><strong>۶۰٪</strong></td>
+            <td>دردهای شبانه جانکاه و عدم توانایی در بالا بردن دست</td>
+          </tr>
+          <tr>
+            <td><strong>آرنج (Elbow) و هیپ (Hip)</strong></td>
+            <td><strong>۵۰٪</strong></td>
+            <td>سایش غضروفی و از دست رفتن کارایی مفاصل اصلی اندام‌ها</td>
+          </tr>
+          <tr>
+            <td><strong>ستون فقرات گردنی (Cervical Spine)</strong></td>
+            <td><strong>۴۰٪</strong></td>
+            <td>بی‌ثباتی و خطر فشرده شدن نخاع به علت دررفتگی‌های مهره‌ای</td>
+          </tr>
+          <tr>
+            <td><strong>مفصل گیجگاهی‌فکی (TMJ)</strong></td>
+            <td><strong>۳۰٪</strong></td>
+            <td>درد شدید در حین باز کردن دهان و جویدن مواد غذایی سخت</td>
+          </tr>
+          <tr>
+            <td><strong>کمربند شانه (Acromioclavicular)</strong></td>
+            <td><strong>۵۰٪</strong></td>
+            <td>حساسیت موضعی به لمس و محدودیت در کارکردهای روزمره شانه</td>
+          </tr>
+          <tr>
+            <td><strong>حنجره (Cricoarytenoid)</strong></td>
+            <td><strong>۱۰٪</strong></td>
+            <td>گرفتگی مداوم صدا و تنگی نفس حاد در روماتیسم شدید</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid2">
+      <div class="mini-card mc-red">
+        <h5>🦆 تغییر شکل گردن قو (Swan Neck Deformity)</h5>
+        <p>کشیدگی و بازشدگی بیش از حد (Hyperextension) در مفصل PIP به همراه انحراف خمشی پاتولوژیک در مفصل DIP انگشتان دست.</p>
+      </div>
+      <div class="mini-card mc-red">
+        <h5>🔘 تغییر شکل دکمه‌مرخصی (Boutonniere Deformity)</h5>
+        <p>انحراف خمشی پایدار در مفصل PIP دست همراه با کشیدگی و بازشدگی بیش از حد در مفصل فرعی DIP انگشت.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ===================== SECTION 2 ===================== -->
+  <div class="section-header sh-indigo" id="sec2">
+    <div class="icon">📋</div>
+    <span>۲. معیارهای نوین تشخیص آرتریت روماتوئید (ACR / EULAR 2010)</span>
+  </div>
+
+  <div class="subsection sub-indigo">
+    <h4>سیستم امتیازدهی تشخیصی بالینی روماتیسم</h4>
+    <p>
+      تشخیص بیماری آرتریت روماتوئید بر اساس یک سیستم جامع امتیازبندی استوار است. کسب <strong class="em">حداقل امتیاز ۶ از ۱۰</strong> بیمار را در زمره مبتلایان قطعی و نیازمند درمان فوری قرار می‌دهد.
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>بخش‌های اصلی معیار تشخیصی</th>
+            <th>جزئیات بالینی درگیری مفاصل و آزمایشگاه</th>
+            <th>امتیاز تشخیصی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="5" style="background:#f5f7ff; font-weight:700;">۱. میزان درگیری مفاصل (بازه ۰ تا ۵ امتیاز)</td>
+            <td>درگیری ۱ مفصل بزرگ (زانو، آرنج، ران، شانه، مچ پا)</td>
+            <td><strong>۰ امتیاز</strong></td>
+          </tr>
+          <tr>
+            <td>درگیری ۲ تا ۱۰ مفصل بزرگ</td>
+            <td><strong>۱ امتیاز</strong></td>
+          </tr>
+          <tr>
+            <td>درگیری ۱ تا ۳ مفصل کوچک (مفصل مچ دست، MCP ، PIP و غیره)</td>
+            <td><strong>۲ امتیاز</strong></td>
+          </tr>
+          <tr>
+            <td>درگیری ۴ تا ۱۰ مفصل کوچک</td>
+            <td><strong>۳ امتیاز</strong></td>
+          </tr>
+          <tr>
+            <td>درگیری بیش از ۱۰ مفصل (که حداقل ۱ مفصل باید جزو مفاصل کوچک باشد)</td>
+            <td><strong>۵ امتیاز</strong></td>
+          </tr>
+          <tr>
+            <td rowspan="3" style="background:#f5f7ff; font-weight:700;">۲. تست‌های اختصاصی سرولوژی (بازه ۰ تا ۳ امتیاز)</td>
+            <td>تست‌های RF منفی و تست Anti-CCP منفی</td>
+            <td><strong>۰ امتیاز</strong></td>
+          </tr>
+          <tr>
+            <td>تست مثبتِ ضعیف (Low-positive) برای RF یا تست Anti-CCP</td>
+            <td><strong>۲ امتیاز</strong></td>
+          </tr>
+          <tr>
+            <td>تست مثبتِ قوی (High-positive) برای RF یا تست Anti-CCP</td>
+            <td><strong>۳ امتیاز</strong></td>
+          </tr>
+          <tr>
+            <td rowspan="2" style="background:#f5f7ff; font-weight:700;">۳. واکنش‌دهنده‌های فاز حاد (بازه ۰ تا ۱ امتیاز)</td>
+            <td>مقادیر کاملاً نرمال و طبیعی برای تست‌های عمومی CRP و ESR</td>
+            <td><strong>۰ امتیاز</strong></td>
+          </tr>
+          <tr>
+            <td>بالا رفتن پاتولوژیک یا مقادیر غیرطبیعی تست‌های CRP یا ESR</td>
+            <td><strong>۱ امتیاز</strong></td>
+          </tr>
+          <tr>
+            <td rowspan="2" style="background:#f5f7ff; font-weight:700;">۴. مدت زمان استمرار علائم (بازه ۰ تا ۱ امتیاز)</td>
+            <td>مدت زمان شروع و بروز نشانه‌ها کمتر از ۶ هفته</td>
+            <td><strong>۰ امتیاز</strong></td>
+          </tr>
+          <tr>
+            <td>تداوم نشانه‌ها برای مدت زمان بالای ۶ هفته (بیماری مزمن)</td>
+            <td><strong>۱ امتیاز</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+
+  <!-- ===================== SECTION 3 ===================== -->
+  <div class="section-header sh-purple" id="sec3">
+    <div class="icon">💊</div>
+    <span>۳. داروهای ضدالتهاب غیراستروئیدی (NSAIDs) و فارماکوتراپی آن</span>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h4>مکانیسم دوز دوگانه و اهمیت بالینی</h4>
+    <p>
+      داروهای ضدالتهاب غیراستروئیدی با مهار سیکلواکسیژناز (COX)، تولید پروستاگلاندین‌ها را متوقف ساخته و به عنوان یک مسکن سریع به محض تشخیص بیماری تجویز می‌شوند. درک تفاوت دوز در این دسته اهمیت حیاتی دارد:
+    </p>
+    <div class="grid2">
+      <div class="mini-card mc-blue">
+        <h5>🔹 دوزهای پایین دارویی</h5>
+        <p>صرفاً اثرات <strong class="em2">ضددرد (Analgesic)</strong> و <strong class="em2">ضدتب (Antipyretic)</strong> دارند و فاقد توانایی سرکوب التهاب‌های فعال بافتی هستند.</p>
+      </div>
+      <div class="mini-card mc-purple">
+        <h5>🔹 دوزهای متوسط تا بالا</h5>
+        <p>دارای اثرات برجسته و درمانی <strong class="em4">ضدالتهابی (Anti-inflammatory)</strong> در کانون مفاصل روماتوئیدی می‌باشند.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h4>جدول مرجع مقادیر مجاز و نحوه تجویز NSAIDها (اسلاید ۵)</h4>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>زیرگروه دارویی</th>
+            <th>نام ژنریک دارو (برند اصلی)</th>
+            <th>اشکال دارویی موجود</th>
+            <th>فاصله مصرف دوزها</th>
+            <th>حداکثر دوز روزانه (mg)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="3" style="background:#f5f7ff; font-weight:700;">سالیسیلات‌ها (Salicylates)</td>
+            <td><strong>Aspirin (اسپرین انتریک‌کوتد)</strong></td>
+            <td>325, 500, 800, 975 mg SR</td>
+            <td>QID (۴ بار در روز)</td>
+            <td>4,000 mg</td>
+          </tr>
+          <tr>
+            <td><strong>Salsalate (سالسالات)</strong></td>
+            <td>Tablets: 500, 750 mg</td>
+            <td>BID–TID (۲ الی ۳ بار)</td>
+            <td>4,800 mg</td>
+          </tr>
+          <tr>
+            <td><strong>Magnesium Choline Salicylate</strong></td>
+            <td>Liquid: 500 mg/5 mL</td>
+            <td>Daily–TID (روزانه تا ۳ بار)</td>
+            <td>4,800 mg</td>
+          </tr>
+          <tr>
+            <td rowspan="4" style="background:#f5f7ff; font-weight:700;">مشتقات پروپیونیک اسید</td>
+            <td><strong>Ibuprofen (ایبوپروفن)</strong></td>
+            <td>200, 400, 600, 800 mg</td>
+            <td>TID–QID (۳ الی ۴ بار)</td>
+            <td>3,200 mg</td>
+          </tr>
+          <tr>
+            <td><strong>Naproxen (ناپروکسن)</strong></td>
+            <td>Tablets: 250, 375, 500 mg</td>
+            <td>BID (۲ بار در روز)</td>
+            <td>1,500 mg</td>
+          </tr>
+          <tr>
+            <td><strong>Naproxen Sodium</strong></td>
+            <td>Tablets: 275, 550 mg</td>
+            <td>BID (۲ بار در روز)</td>
+            <td>1,375 mg</td>
+          </tr>
+          <tr>
+            <td><strong>Flurbiprofen (فلوربی‌پروفن)</strong></td>
+            <td>Tablets: 50, 100 mg</td>
+            <td>BID–TID (۲ الی ۳ بار)</td>
+            <td>300 mg</td>
+          </tr>
+          <tr>
+            <td rowspan="4" style="background:#f5f7ff; font-weight:700;">مشتقات استیک اسید</td>
+            <td><strong>Diclofenac (دیکلوفناک / ولتارن)</strong></td>
+            <td>Tabs: 25, 50, 75 mg DR ; 100 mg XR</td>
+            <td>BID–TID (۲ الی ۳ بار)</td>
+            <td>200 mg</td>
+          </tr>
+          <tr>
+            <td><strong>Indomethacin (ایندومتاسین)</strong></td>
+            <td>Caps: 25, 50 mg ; 75 mg SR</td>
+            <td>TID–QID / آهسته‌رها: Daily-BID</td>
+            <td>200 mg (SR: 150 mg)</td>
+          </tr>
+          <tr>
+            <td><strong>Ketorolac (کتورولاک / تورادول)</strong></td>
+            <td>Tablets: 10 mg / Ampoules</td>
+            <td>QID (۴ بار در روز)</td>
+            <td>40 mg (مصرف زیر ۵ روز)</td>
+          </tr>
+          <tr>
+            <td><strong>Sulindac (سولینداک)</strong></td>
+            <td>Tablets: 150, 200 mg</td>
+            <td>BID (۲ بار در روز)</td>
+            <td>400 mg</td>
+          </tr>
+          <tr>
+            <td rowspan="2" style="background:#f5f7ff; font-weight:700;">اوکسیکام‌ها (Oxicams)</td>
+            <td><strong>Piroxicam (پیروکسیکام)</strong></td>
+            <td>Capsules: 10, 20 mg</td>
+            <td>Daily (۱ بار در روز)</td>
+            <td>20 mg</td>
+          </tr>
+          <tr>
+            <td><strong>Meloxicam (ملوکسیکام)</strong></td>
+            <td>Tablets: 7.5, 15 mg</td>
+            <td>Daily (۱ بار در روز)</td>
+            <td>15 mg</td>
+          </tr>
+          <tr>
+            <td style="background:#f5f7ff; font-weight:700;">مهارکننده اختصاصی COX-2</td>
+            <td><strong>Celecoxib (سلکوکسیب)</strong></td>
+            <td>Capsules: 50, 100, 200, 400 mg</td>
+            <td>BID (۲ بار در روز)</td>
+            <td>400 mg</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+
+  <!-- ===================== SECTION 4 ===================== -->
+  <div class="section-header sh-teal" id="sec4">
+    <div class="icon">🛡️</div>
+    <span>۴. سمیت گوارشی ناشی از NSAIDها و روش‌های محافظت معده</span>
+  </div>
+
+  <div class="subsection sub-teal">
+    <h4>پاتوژنز و مکانیسم آسیب گوارشی</h4>
+    <p>
+      داروهای ضدالتهاب غیراستروئیدی اثرات "ضدسایتوکاینی" نامطلوب روی بافت‌های حفاظتی دارند. مهار پروستاگلاندین‌ها (PGE2 و PGI2) مانع از ترشح طبیعی بی‌کربنات و لایه محافظ ضخیم موکوسی در جدار داخلی معده شده و شرایط را برای نفوذ مخرب اسید معده و خونریزی شدید گوارشی (<strong class="em">GI Bleeding</strong>) فراهم می‌آورد.
+    </p>
+    <div class="infobox ib-red">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>نقش و محدودیت داروی میزوپروستول (Misoprostol):</strong> این دارو به عنوان آنالوگ پروستاگلاندین E1، لایه محافظتی معده را بازسازی کرده و در دوز ۲۰۰ میکروگرم ۴ بار در روز اثرات پیشگیرانه بالایی بر خونریزی دارد. اما به دلیل ایجاد انقباضات شدید رحمی و خطر بسیار جدی <strong>سقط جنین</strong>، تجویز و توزیع آن در کشور به این منظور ممنوع است.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-teal">
+    <h4>غربالگری بیماران پرخطر و کاندیداهای پیشگیری گوارشی</h4>
+    <p>
+      بر اساس معیارهای بالینی استاد، فاکتورهای زیر خطر خونریزی معده را به شدت بالا می‌برند:
+    </p>
+    <ul class="list-styled red">
+      <li><span class="li-content">سن بالای <strong>۶۵ سال</strong></span></li>
+      <li><span class="li-content">داشتن سابقه قبلی زخم معده یا اثنی‌عشر (Ulcers)</span></li>
+      <li><span class="li-content">مصرف همزمان کورتیکواستروئیدها، آسپرین یا داروهای ضدانعقاد خون</span></li>
+      <li><span class="li-content">مصرف طولانی‌مدت با دوزهای بسیار بالای داروهای NSAID</span></li>
+    </ul>
+
+    <div class="grid2" style="margin-top:10px;">
+      <div class="mini-card mc-red">
+        <h5>🚨 کاندیدای پرخطر (ریسک بالا)</h5>
+        <p>بیمارانی که دارای بیش از ۲ فاکتور خطر باشند. تجویز NSAID باید متوقف شود یا صرفاً همراه با مهارکننده اختصاصی COX-2 (Celecoxib) به علاوه درمان کمکی با PPI تجویز گردد.</p>
+      </div>
+      <div class="mini-card mc-orange">
+        <h5>⚠️ کاندیدای خطر متوسط</h5>
+        <p>بیماران دارای ۱ الی ۲ فاکتور خطر. تجویز همراه با داروی PPI الزامی است. در روماتولوژیست‌های پرریسک قلبی، داروی <strong>ناپروکسن</strong> انتخاب ایمن‌تری قلمداد می‌شود.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-teal">
+    <h4>پروتکل نوین درمان و مانیتورینگ گوارشی</h4>
+    <p>
+      در صورت بروز علائم خونریزی، نارسایی گوارشی یا ایجاد زخم پپتیک حاد، اقدامات زیر الزامی است:
+    </p>
+    <ul class="list-styled green">
+      <li><span class="li-content"><strong class="em3">اقدام اول:</strong> قطع فوری و کامل داروی NSAID کاتالیزور آسیب.</span></li>
+      <li><span class="li-content"><strong class="em3">اقدام دوم:</strong> آغاز سریع رژیم درمانی ۴ تا ۸ هفته‌ای با مهارکننده‌های پمپ پروتون (PPIs) مانند پانتوپرازول و رابپرازول. PPIها به دلیل اثربخشی بالا (Efficacy/FEKC) روند التیام زخم را به شدت سرعت بخشیده و بسیار برتر از H2 بلاکرها (مانند فاموتیدین و سایمیتیدین) هستند. در صورت لزوم به ادامه اجباری NSAID، دوره مصرف PPI تا ۱۲ هفته تمدید می‌شود.</span></li>
+      <li><span class="li-content"><strong class="em3">اقدام سوم:</strong> بررسی و درمان ریشه‌کنی باکتری هلیکوباکتر پیلوری (H. pylori) در صورت مثبت بودن آزمایش به مدت حداقل ۱۰ روز با آنتی‌بیوتیک‌های مربوطه.</span></li>
+    </ul>
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">💡</span>
+      <div>
+        <strong>یک نکته مهم امتحانی:</strong> داروی سوکرالفیت (Sucralfate) و آنتی‌اسیدهای عمومی <strong>هیچ‌گونه اثری</strong> در پیشگیری یا درمان آسیب‌های حاد گوارشی ناشی از مصرف NSAIDها ندارند.
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ===================== SECTION 5 ===================== -->
+  <div class="section-header sh-red" id="sec5">
+    <div class="icon">🚨</div>
+    <span>۵. کورتیکواستروئیدها (کورتون‌ها) و مدیریت بالینی عوارض آنها</span>
+  </div>
+
+  <div class="subsection sub-red">
+    <h4>موقعیت بالینی و پروتکل تجویز کورتون‌ها</h4>
+    <p>
+      کورتیکواستروئیدها داروهایی فوق‌العاده قوی در سرکوب پاسخ‌های ایمنی و التهاب‌های مخرب هستند. این داروها برای مهار سریع حملات حاد (پل درمانی) تا شروع اثربخشی داروهای اساسی استفاده می‌شوند.
+    </p>
+    <ul class="list-styled red">
+      <li><span class="li-content"><strong>تزریق داخل مفصلی:</strong> در موارد درگیری‌های مونوآرتیکولار (تک مفصلی) محدود کاربرد دارد و می‌تواند برای <strong>۲ تا ۶ ماه</strong> التهاب را فروکش کند.</span></li>
+      <li><span class="li-content"><strong>آمپول‌های کورتون طولانی‌اثر (Long-acting):</strong> مایعاتی شیری‌رنگ هستند که دوز بسیار کمی داشته اما به علت ویژگی نامحلول خود، اثراتی طولانی‌مدت در بدن دارند. تزریق عضلانی کورتون‌های طولانی‌اثر در بیماری‌های چندمفصلی سیستمیک <strong>هیچ کاربردی ندارد</strong> و فقط باید به صورت داخل مفصلی استفاده شوند.</span></li>
+      <li><span class="li-content"><strong>درمان سیستمیک چندمفصلی:</strong> باید از فرم‌های خوراکی (مانند پردنیزولون) با کمترین دوز ممکن استفاده شود. دوز دارو باید در فرآیند بهبودی به تدریج قطع (Tapering) گردد تا از نارسایی غده فوق کلیوی و بحران حاد آدرنال (Adrenal Crisis) پیشگیری شود.</span></li>
+    </ul>
+
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">🔍</span>
+      <div>
+        <strong>رد یک باور غلط درباره دگزامتازون:</strong> دگزامتازون به عنوان پرمصرف‌ترین کورتون، به مدت حداکثر <strong>۷۲ ساعت</strong> در بدن باقی می‌ماند. این فرضیه عمومی که دگزا به کلی مانع جذب کلسیم می‌شود، درست نیست؛ اما استفاده مکرر و طولانی‌مدت از آن مسلماً به استئوپروز جدی منتهی می‌گردد. همچنین مصرف کورتون در هنگام وجود بیماری‌های فعال عفونی، سیر عفونت را به شدت تسریع می‌کند.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-red">
+    <h4>عوارض مصرف مستمر، سوءمصرف دارویی و آموزش بیمار</h4>
+    <p>
+      مصرف خودسرانه کورتون‌ها با عوارضی چون استئوپروز حاد، افزایش فشار خون، دیابت استروئیدی، کاتاراکت، گلوکوم، سرکوب ایمنی و نشانه‌های سندرم کوشینگ همراه است.
+    </p>
+    <div class="infobox ib-red">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>سوءمصرف داروهای کورتونی در عطاری‌ها:</strong> در فرمولاسیون پودرهای دست‌ساز سنتی افزایش وزن (چاقی) عطاری‌ها، مقادیر بسیار بالایی از داروی دگزامتازون استفاده می‌شود. کورتون با احتباس آب و املاح در بدن و بازتوزیع چربی‌ها ظاهری چاق پدید می‌آورد اما مصرف‌کننده را به سمت <strong>پوکی استخوان حاد و نکروز آواسکولار سر استخوان فمور (تخریب استخوان لگن)</strong> سوق می‌دهد. داروی آمفتامین نیز به عنوان پایه داروهای لاغری غیرمجاز، مسبب آسیب‌های روانی و عصبی غیرقابل برگشت است.
+      </div>
+    </div>
+
+    <h4>آموزش علائم هشداردهنده به بیماران روماتولوژی</h4>
+    <p>
+      بیمارانی که همزمان از کورتون و NSAID استفاده می‌کنند، باید فوراً نشانه‌های بحران گوارشی را پایش کرده و در صورت بروز علائم زیر سریعاً به پزشک مراجعه نمایند:
+    </p>
+    <ul class="list-styled red">
+      <li><span class="li-content">استفراغ خونی واضح (Hematemesis) یا بالا آوردن مایع شبیه تفاله قهوه</span></li>
+      <li><span class="li-content">دفع خلط حاوی خون تیره یا فعال</span></li>
+      <li><span class="li-content">مدفوع سیاه، نرم و بسیار چسبنده ملقب به <strong class="em">ملنا (Melena)</strong></span></li>
+    </ul>
+    <p style="margin-top: 10px;">
+      همچنین به علت افزایش آسیب پذیری با بالا رفتن سن، این داروها در سالمندان، بیماران دچار نقص ایمنی یا مبتلایان به بیماری‌های پیشرفته کلیوی باید با نهایت احتیاط تجویز شوند.
+    </p>
+  </div>
+
+
+  <!-- ===================== SECTION 6 ===================== -->
+  <div class="section-header sh-indigo" id="sec6">
+    <div class="icon">💉</div>
+    <span>۶. متوترکسات (Methotrexate - MTX)؛ استاندارد طلایی درمان</span>
+  </div>
+
+  <div class="subsection sub-indigo">
+    <h4>جایگاه پاتولوژیک و تفاوت بنیادی DMARDs با مسکن‌ها</h4>
+    <p>
+      بر خلاف داروهای مسکن و NSAIDها که موقتاً علائم درد و تب را مهار می‌کنند، داروهای <strong class="em2">DMARD</strong> روند تخریب بیولوژیک مفاصل را متوقف کرده و مستقیماً غشاهای سینوویال و واسطه‌های ایمنی را تعدیل می‌سازند.
+    </p>
+    <div class="infobox ib-blue">
+      <span class="ib-icon">🥇</span>
+      <div>
+        <strong>متوترکسات (MTX):</strong> این دارو به علت کارایی فوق‌العاده بالا، هزینه اندک درمانی و مشخصات ایمنی مناسب، داروی <strong>خط اول و بلامنازع</strong> در آغاز درمان آرتریت روماتوئید است.
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-indigo">
+    <h4>فرکانس مصرف، تیتراسیون دوز و عوارض جانبی</h4>
+    <p>
+      شروع اثربخشی بالینی متوترکسات معمولاً کند بوده و به مدت چندین هفته زمان نیاز دارد؛ از این رو در اوایل درمان، داروهای NSAID به عنوان کمک‌درمان تجویز می‌شوند.
+    </p>
+    <div class="kv-row">
+      <span class="kv-key">دوز شروع درمان:</span>
+      <span class="kv-value"><strong>۷.۵ تا ۱۵ میلی‌گرم در هفته</strong></span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">بازه زمانی و فرکانس مصرف:</span>
+      <span class="kv-value"><strong class="em">فقط یک بار در هفته!</strong> مصرف روزانه متوترکسات سمیت‌های بسیار شدید و کشنده‌ای ایجاد می‌کند.</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">پروتکل افزایش دوز:</span>
+      <span class="kv-value">افزایش تدریجی دوز به میزان ۲.۵ میلی‌گرم در هر ۴ هفته بر اساس تحمل بیمار.</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">حداکثر دوز هفتگی:</span>
+      <span class="kv-value">تیتراسیون دوز معمولاً تا دوز حداکثر <strong>۲۵ میلی‌گرم در هفته</strong> صورت می‌گیرد.</span>
+    </div>
+
+    <div class="infobox ib-yellow" style="margin-top:15px;">
+      <span class="ib-icon">💡</span>
+      <div>
+        <strong>راهکارهای غلبه بر عوارض شدید گوارشی متوترکسات:</strong>
+        <p style="margin-top: 5px;">
+          در صورت بروز ناسازگاری شدید گوارشی، تهوع یا مهار فعالیت‌های آنزیمی کبد با متوترکسات، پزشک معالج از متدهای زیر استفاده می‌کند:
+        </p>
+        <ol style="margin-right: 20px; margin-top: 5px;">
+          <li>تقسیم کردن دوز هفتگی به ۲ الی ۳ دوز منقسم (با فاصله‌های ۱۲ ساعته در طول یک روز مشخص از هفته).</li>
+          <li>تغییر شکل مصرف به آمپول‌های <strong>زیرجلدی (SC)</strong> یا تزریق عضلانی (IM) یک بار در هفته. فرم تزریقی زیرجلدی رایج‌تر بوده و به علت عدم ورود به سیکل گوارشی و عدم مواجهه با اثر پدیده عبور اول کبدی (First-pass effect) و چرخه روده‌ای-کبدی، کارایی بالاتری داشته و فاقد سمیت گوارشی است.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection sub-indigo">
+    <h4>عوارض جانبی و پروتکل‌های مانیتورینگ</h4>
+    <p>
+      شایع‌ترین عوارض بالینی شامل تهوع، استفراغ، ریزش موی خفیف (Alopecia) و ایجاد زخم‌های دهانی شدید (Stomatitis) است. از عوارض نادر ولی بسیار خطرناک آن می‌توان به سرکوب لکوسیت‌ها در مغز استخوان (Myelosuppression) و آسیب پیشرونده کبد (فیبروز و سیروز کبدی) اشاره کرد.
+    </p>
+    <div class="infobox ib-blue">
+      <span class="ib-icon">🩸</span>
+      <div>
+        <strong>پروتکل مانیتورینگ بیوشیمیایی:</strong> بیماران پیش از مصرف باید آزمایش خون پایه (<strong class="em2">CBC</strong>) و آزمایش‌های آنزیم‌های کبد (<strong class="em2">LFT</strong>) را انجام دهند. این پایش در طول ۶ ماه اول درمان باید <strong>ماهی یک بار</strong> تکرار شده و پس از آن در فواصل ۴ تا ۸ هفته‌ای تا انتهای مصرف پیگیری گردد. بروز پنومونی اینترستیشال حاد از سمیت‌های ریوی بسیار نادر ولی خطرناک است.
+      </div>
+    </div>
+    <div class="infobox ib-red">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>هشدار مطلق تراتوژن بودن متوترکسات:</strong> به دلیل ویژگی مهارکنندگی فولات، متوترکسات به شدت موجب بروز ناهنجاری‌های جنینی می‌گردد و بارداری در حین مصرف آن کاملاً ممنوع است.
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ===================== SECTION 7 ===================== -->
+  <div class="section-header sh-teal" id="sec7">
+    <div class="icon">👁️</div>
+    <span>۷. سایر DMARDهای سنتتیک (هیدروکسی‌کلروکین، سولفاسالازین و لفلونوماید)</span>
+  </div>
+
+  <div class="subsection sub-teal">
+    <h4>الف) هیدروکسی‌کلروکین (Hydroxychloroquine - HCQ)</h4>
+    <p>
+      دارویی با عوارض جانبی بسیار اندک و تحمل‌پذیری فوق‌العاده بالا در بیماران است که در موارد ابتلا به بیماری‌های خفیف روماتیسمی یا به عنوان درمان همراه استفاده می‌شود.
+    </p>
+    <div class="infobox ib-red">
+      <span class="ib-icon">👁️</span>
+      <div>
+        <strong>خطر سمیت شبکیه (Retinopathy):</strong> مهم‌ترین و جدی‌ترین عارضه جانبی این دارو، آسیب تدریجی به شبکیه چشم است که علائم اولیه آن با کاهش وضوح دید و افت فیلد بینایی پدید می‌آید. معاینات چشمی منظم بیمار به صورت دوره‌ای (حداقل سالی یک بار) الزامی است.
+      </div>
+    </div>
+    <p>
+      بروز رتینوپاتی معمولاً وابسته به دوزهای انباشته بسیار بالای دارو (بالای <strong>۸۰۰ گرم</strong>) است. عواملی نظیر سن بالای ۶۰ سال، ابتلا به بیماری‌های مزمن کبدی و چشمی خطر این سمیت را به شدت ارتقا می‌دهند. این دارو در مبتلایان به نارسایی‌های پیشرفته کلیوی (Renal Impairment) به هیچ وجه نباید تجویز شود.
+    </p>
+  </div>
+
+  <div class="subsection sub-teal">
+    <h4>ب) سولفاسالازین (Sulfasalazine - SSZ)</h4>
+    <p>
+      دارویی با شروع اثر نسبتاً کند است و بروز اولین اثرات درمانی بالینی آن معمولاً به <strong>۲ تا ۳ ماه</strong> زمان نیاز دارد. این دارو عموماً در موارد خفیف یا ترکیب‌های چند دارویی استفاده می‌شود.
+    </p>
+    <ul class="list-styled red">
+      <li><span class="li-content"><strong>دوز شروع و تیتراسیون:</strong> درمان با قرص‌های ۵۰۰ میلی‌گرمی روزانه شروع شده و دوز دارو به تدریج به صورت هفتگی ارتقا می‌یابد تا به دوز درمانی ۱,۰۰۰ میلی‌گرم ۲ الی ۳ بار در روز برسد.</span></li>
+      <li><span class="li-content"><strong>عوارض جانبی شایع:</strong> تهوع، راش‌های پوستی آلرژیک، سردردهای آزاردهنده در شروع درمان و لکوپنی شدید (افت گلبول‌های سفید). هپاتیت حاد و سیروز از عوارض نادر هستند.</span></li>
+      <li><span class="li-content"><strong>پروتکل مانیتورینگ خونی:</strong> به دلیل خطر لکوپنی، پایش آزمایش خون CBC بیمار در ۳ ماه اول درمان به صورت <strong>هر ۲ تا ۴ هفته یک بار</strong> و پس از آن در طول درمان هر ۳ ماه یک بار کاملاً الزامی است.</span></li>
+    </ul>
+  </div>
+
+  <div class="subsection sub-teal">
+    <h4>ج) لفلونوماید (Leflunomide - LEF)</h4>
+    <p>
+      لفلونوماید یک <strong class="em4">مهارکننده سنتز پیریمیدین</strong> است که از تکثیر لنفوسیت‌های فعال ممانعت کرده و شروع اثر درمانی بسیار سریعی (از هفته چهارم درمان) دارد. در شرایط ناسازگاری کامل بیمار با متوترکسات، لفلونوماید خط اول جایگزین دارویی به حساب می‌آید.
+    </p>
+    <div class="kv-row">
+      <span class="kv-key">دوز بارگذاری (Loading Dose):</span>
+      <span class="kv-value">تجویز دوز بالای <strong>۱۰۰ میلی‌گرم روزانه به مدت ۳ روز</strong> جهت اشباع سریع خون (که در صورت سابقه عوارض شدید گوارشی، با دوز معمولی آغاز می‌شود).</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">دوز نگه‌دارنده (Maintenance):</span>
+      <span class="kv-value">روزانه دوز <strong>۱۰ تا ۲۰ میلی‌گرم</strong> به صورت خوراکی.</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">عوارض جانبی شایع:</span>
+      <span class="kv-value">اسهال حاد (در ۲۰ تا ۳۰ درصد بیماران)، راش‌های پوستی، آلوپسی ملایم، بالا رفتن آنزیم‌های عملکرد کبد و افزایش فشار خون.</span>
+    </div>
+    <div class="infobox ib-red" style="margin-top:10px;">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>سمیت جنینی بسیار بالا (Teratogenicity):</strong> این دارو به شدت موجب ایجاد ناهنجاری‌های مرگبار جنینی می‌شود. در صورت تمایل به بارداری پس از قطع دارو، باید پروتکل شستشوی سریع دارو با داروی <strong>کلستیرامین (Washout Protocol)</strong> به دقت اجرا شود.
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ===================== SECTION 8 ===================== -->
+  <div class="section-header sh-cyan" id="sec8">
+    <div class="icon">🧬</div>
+    <span>۸. داروهای بیولوژیک (bDMARDs) در روماتولوژی</span>
+  </div>
+
+  <div class="subsection sub-cyan">
+    <h4>ساختار بیولوژیک و جایگاه دارویی</h4>
+    <p>
+      داروهای بیولوژیک در روماتولوژی، آنتی‌بادی‌های تخصصی مونوکلونال یا پروتئین‌های نوترکیب کایمریک هستند که به صورت هدفمند واسطه‌های اصلی التهاب مانند سایتوکین‌ها یا فاکتورهای رشد را مهار می‌کنند. این فرآورده‌ها به دلیل بهای بالا، در موارد بیماری‌های شدید و مقاوم به DMARDهای معمولی استفاده می‌شوند.
+    </p>
+    <ul class="list-styled purple">
+      <li><span class="li-content"><strong>Rituximab (ریتوکسی‌مب):</strong> آنتی‌بادی منحصربه‌فرد علیه گیرنده‌های سطحی سلول‌های B (گیرنده CD20) که پاسخ‌های خودایمنی را متوقف می‌سازد. این دارو کارایی ارزنده‌ای در بیماری‌های التهابی ریوی ناشی از روماتیسم و کرونا نیز بروز داده است.</span></li>
+      <li><span class="li-content"><strong>Tocilizumab / Actemra (اکتمرا):</strong> مسدودکننده اختصاصی گیرنده‌های سایتوکین کلیدی اینترلوکین ۶ (IL-6).</span></li>
+      <li><span class="li-content"><strong>Infliximab / Inflectra (اینفلکسی‌مب):</strong> مهارکننده بسیار قوی فاکتور نکروز دهنده تومور آلفا (TNF-alpha).</span></li>
+    </ul>
+    <div class="infobox ib-green">
+      <span class="ib-icon">🏆</span>
+      <div>
+        <strong>نتیجه‌گیری نهایی کلاسی:</strong> تشخیص به موقع بیماری، آغاز زودهنگام رژیم‌های DMARD و مدیریت هوشمندانه دارویی، مفاصل بیمار را از تخریب پیشرونده استخوانی و ناتوانی‌های ماندگار جسمی به کلی مصون می‌دارد.
+      </div>
+    </div>
+  </div>
+
+</div> <!-- END MAIN -->
+
+<!-- ===================== FOOTER ===================== -->
+<div class="footer">
+  <p>📚 مرجع علمی جامع درس فارماکولوژی ۲ — مبحث بیماری‌های مفاصل و کورتیکواستروئیدها</p>
+  <p style="margin-top: 8px; font-size: 0.85em; opacity: 0.7;">تهیه‌شده توسط احمدرضا عبداللهی‌پور </p>
+</div>
+
+
+<!-- ===================== کدهای تعاملی اصلاح‌شده مانیفست مطالعه ===================== -->
+<script>
+  // حل بحران لود شدن کدهای مخرب قدیمی از کش مرورگر با پاکسازی خودکار
+  const oldStateKeys = [
+    "pharma2_ses2_state_v1", 
+    "pharma2_ses2_state_v2", 
+    "pharma2_ses2_state_v3",
+    "pharma2_html_state_v5_final"
+  ];
+  oldStateKeys.forEach(k => localStorage.removeItem(k));
+
+  const storageStateKey = "pharma2_html_state_v5_ses2_final";
+  let savedRange = null; 
+  let activeMarker = null;
+
+  document.addEventListener("DOMContentLoaded", () => {
+    loadPageState();
+  });
+
+  // ذخیره کل کدهای داخل کانتینر محتوا در localStorage برای ماندگاری کامل تغییرات
+  function savePageState() {
+    const mainHTML = document.querySelector('.main').innerHTML;
+    localStorage.setItem(storageStateKey, mainHTML);
+  }
+
+  // لود تغییرات ذخیره شده
+  function loadPageState() {
+    const savedHTML = localStorage.getItem(storageStateKey);
+    if (savedHTML) {
+      document.querySelector('.main').innerHTML = savedHTML;
+    }
+  }
+
+  // هایلایت بومی سازگار با iOS/Safari و مابقی مرورگرها بدون به هم ریختن استایل
+  function applyColorHighlight(colorHex) {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا متنی از جزوه را با ماوس یا لمس طولانی انتخاب کنید.");
+      return;
+    }
+
+    const main = document.querySelector('.main');
+    const originalEditable = main.contentEditable;
+    
+    main.contentEditable = "true";
+    
+    try {
+      document.execCommand("styleWithCSS", false, true);
+      document.execCommand("backColor", false, colorHex);
+    } catch (e) {
+      console.error("خطای هایلایت:", e);
+    }
+    
+    main.contentEditable = originalEditable;
+    selection.removeAllRanges();
+    savePageState();
+  }
+
+  // پاک کردن بومی و کامل هایلایت‌های اعمال شده با دستور بومی مرورگر
+  function clearSelectedHighlight() {
+    applyColorHighlight('transparent');
+  }
+
+  // ثبت محدوده انتخاب کاربر دقیقا قبل از باز شدن مودال (حل مشکل سافاری آیفون)
+  function addNoteAtSelection() {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا بخشی از متن را با کشیدن انگشت یا ماوس انتخاب کنید تا یادداشت به آنجا متصل شود.");
+      return;
+    }
+
+    // کپی برداری عمیق از رنج انتخابی برای دور زدن لغو سلکشن در هنگام فوکوس روی فیلد متن آیفون
+    savedRange = selection.getRangeAt(0).cloneRange();
+    
+    activeMarker = null; 
+    document.getElementById("modal-title").innerText = "ثبت یادداشت جدید در این محل";
+    document.getElementById("modal-note-input").value = "";
+    document.getElementById("btn-delete-note").style.display = "none";
+    document.getElementById("note-edit-modal").style.display = "flex";
+  }
+
+  // ذخیره نهایی یادداشت جدید یا اعمال ویرایش روی یادداشت‌های قبلی
+  function saveNoteChanges() {
+    const text = document.getElementById("modal-note-input").value.trim();
+    if (!text) {
+      alert("لطفاً متن یادداشت را وارد کنید.");
+      return;
+    }
+
+    if (activeMarker === null) {
+      // استفاده از محدوده ذخیره شده قبل از فعال شدن فوکوس مودال
+      if (savedRange) {
+        const marker = document.createElement("span");
+        marker.className = "note-marker";
+        marker.setAttribute("data-note", text);
+        // تولتیپ خالص سی‌اس‌اس را درون تگ تزریق می‌کنیم تا نسخه خروجی بدون جاوا اسکریپت در نمایشگر پیش‌فرض آیفون نیز کار کند
+        marker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+        marker.contentEditable = "false";
+        
+        try {
+          savedRange.collapse(false); // انتقال به انتهای بخش منتخب
+          savedRange.insertNode(marker);
+        } catch (e) {
+          console.error("Error inserting marker:", e);
+          alert("امکان درج یادداشت در این بخش به دلیل تداخل تگ‌ها وجود ندارد. لطفا متن ساده‌تری را انتخاب کنید.");
+        }
+        savedRange = null; // ریست کردن برای جلوگیری از تداخل
+      } else {
+        alert("محدوده متن انتخاب شده معتبر نیست. لطفاً مجدداً متن را انتخاب کنید.");
+        return;
+      }
+    } else {
+      // ویرایش یادداشت ثبت شده از قبل
+      activeMarker.setAttribute("data-note", text);
+      activeMarker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+    }
+
+    closeNoteModal();
+    savePageState();
+  }
+
+  // حذف یادداشت فعال
+  function deleteActiveNote() {
+    if (activeMarker && confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      activeMarker.remove();
+      closeNoteModal();
+      savePageState();
+    }
+  }
+
+  // بستن مودال ثبت یادداشت
+  function closeNoteModal() {
+    document.getElementById("note-edit-modal").style.display = "none";
+    activeMarker = null;
+    savedRange = null;
+  }
+
+  // گوش دادن به رویداد کلیک روی نشانه‌های یادداشت درون‌متنی (حتی پس از لود مجدد صفحه)
+  document.addEventListener("click", (e) => {
+    if (e.target.classList.contains("note-marker")) {
+      activeMarker = e.target;
+      const savedText = activeMarker.getAttribute("data-note") || "";
+      document.getElementById("modal-title").innerText = "مشاهده و ویرایش یادداشت";
+      document.getElementById("modal-note-input").value = savedText;
+      document.getElementById("btn-delete-note").style.display = "inline-block";
+      document.getElementById("note-edit-modal").style.display = "flex";
+    }
+  });
+
+  // باز کردن مودال کل یادداشت‌ها جهت مرور یکجای خلاصه‌ها
+  function viewAllNotes() {
+    const markers = document.querySelectorAll(".note-marker");
+    const listContainer = document.getElementById("all-notes-list");
+    listContainer.innerHTML = "";
+
+    if (markers.length === 0) {
+      listContainer.innerHTML = '<p style="text-align:center; color:var(--muted); font-size:14px; padding:20px 0;">هیچ یادداشتی در کل متن ثبت نشده است.</p>';
+      document.getElementById("all-notes-modal").style.display = "flex";
+      return;
+    }
+
+    markers.forEach((marker, index) => {
+      const noteText = marker.getAttribute("data-note") || "";
+      const context = marker.previousSibling ? marker.previousSibling.textContent.slice(-35) : "...";
+      
+      const card = document.createElement("div");
+      card.className = "mini-card mc-blue";
+      card.style.marginBottom = "12px";
+      card.innerHTML = `
+        <div style="font-size:11px; color:var(--muted); margin-bottom:5px;">یادداشت شماره ${index + 1} (متن مجاور: "...${escapeHTML(context)}")</div>
+        <div style="font-weight:bold; font-size:14px; line-height:1.6; white-space:pre-wrap; color:var(--text);">${escapeHTML(noteText)}</div>
+        <div style="margin-top:10px; display:flex; gap:8px;">
+          <button onclick="scrollToMarker(${index})" class="tag tag-blue" style="border:none; cursor:pointer; padding:4px 10px;">🔍 پرش به محل یادداشت</button>
+          <button onclick="deleteMarkerFromList(${index})" class="tag tag-red" style="border:none; cursor:pointer; padding:4px 10px;">❌ حذف</button>
+        </div>
+      `;
+      listContainer.appendChild(card);
+    });
+
+    document.getElementById("all-notes-modal").style.display = "flex";
+  }
+
+  // پرش به موقعیت یادداشت و افکت چشمک زن برای مکان‌یابی آنی
+  window.scrollToMarker = function(index) {
+    const markers = document.querySelectorAll(".note-marker");
+    if (markers[index]) {
+      closeAllNotesModal();
+      markers[index].scrollIntoView({ behavior: "smooth", block: "center" });
+      
+      const originalBg = markers[index].style.backgroundColor;
+      markers[index].style.backgroundColor = "#ff5252";
+      markers[index].style.transform = "scale(1.4)";
+      
+      setTimeout(() => {
+        markers[index].style.backgroundColor = originalBg;
+        markers[index].style.transform = "scale(1)";
+      }, 1500);
+    }
+  };
+
+  // حذف مستقیم یادداشت از لیست جامع
+  window.deleteMarkerFromList = function(index) {
+    if (confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      const markers = document.querySelectorAll(".note-marker");
+      if (markers[index]) {
+        markers[index].remove();
+        savePageState();
+        viewAllNotes(); 
+      }
+    }
+  };
+
+  // ذخیره و دانلود فایل نهایی با هایلایت‌ها و یادداشت‌های هک‌شده درون کد (بدون نیاز به جاوا اسکریپت)
+  function exportModifiedHTML() {
+    const docClone = document.cloneNode(true);
+    
+    // کپی کردن محتوای تغییریافته به کلون جدید سند جهت خروجی نهایی
+    const currentMainHTML = document.querySelector('.main').innerHTML;
+    docClone.querySelector('.main').innerHTML = currentMainHTML;
+    
+    const htmlString = '<!DOCTYPE html>\n' + docClone.documentElement.outerHTML;
+    
+    const blob = new Blob([htmlString], { type: "text/html;charset=utf-8" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "جزوه_فارماکولوژی2_جلسه2_نهایی.html";
+    link.click();
+  }
+
+  function closeAllNotesModal() {
+    document.getElementById("all-notes-modal").style.display = "none";
+  }
+
+  function escapeHTML(str) {
+    return str.replace(/[&<>'"]/g, 
+      tag => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        "'": '&#39;',
+        '"': '&quot;'
+      }[tag] || tag)
+    );
+  }
+</script>
+
+</body>
+</html>
